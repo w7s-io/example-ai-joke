@@ -9,7 +9,7 @@ and the W7S-provided AI service binding to generate one random joke at a time.
 - `backend/index.js`: generated Worker backend bundle deployed by W7S.
 - `frontend/src`: React frontend source.
 - `frontend/dist`: generated static frontend served by W7S.
-- `.github/workflows/deploy.yml`: deploys this repo with `w7s-io/w7s-cloud@v1`.
+- `.github/workflows/deploy.yml`: deploys this repo with `w7s-io/w7s-deploy@v1`.
 
 ## How It Works
 
